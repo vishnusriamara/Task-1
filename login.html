@@ -2,21 +2,93 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Page</title>
+    <meta name="viewport" content="width=form, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url("https://static.vecteezy.com/system/resources/thumbnails/019/523/927/small/abstract-digital-fingerprint-login-concept-identity-verification-illustration-with-digital-hand-wireframe-security-protection-on-a-futuristic-modern-background-vector.jpg");
+            background-size: cover;
+            min-height: 80vh;
+        }
+        .parent-container{
+            background-color: white;
+            width: 40%;
+            min-height: 30px;
+            border-radius: 10px;
+            margin:5% auto 0% auto;
+            text-align:center;
+            padding: 7px 10px 30px 10px;
+            font-family: sans-serif;
+        }
+        .parent-container a{
+            color:black
+        }
+        .form-field {
+            margin: 5% 0px;
+        }
+        .form-field-input {
+            padding: 10px;
+            width:80%;
+
+        }
+        .form-checkbox, .login-link{
+            margin: auto;
+            width:80%;
+            text-align: left;
+            font-size: 0.8rem;
+            font-weight: bold;
+
+        }
+        .btn-grad {
+            background-image: linear-gradient(to right, #2a79b5 0% light #cb7ce1 51% #88cd88);
+            margin:10px auto;
+            padding: 13px 45px;
+            width:85%;
+            /* text-emphasis-color: #000000; */
+            text-align:center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: #0b0303;
+            box-shadow: 0 0 15px hsl(212, 10%, 25%);
+            border-radius:5px;
+            display: block;
+            outline : none;
+            border:none;
+        }
+        .btn-grad:hover {
+            background-position: right center;
+            color:#0c5595;
+            text-decoration: none;
+        }
+        .login-link{
+            margin-top:8%;
+            text-align: center;
+        }
+    </style>
 </head>
 <body>
-    <h1>Login Page</h1>
-    <form action="./biography.html">
-        <p>
-        <input type="email" name="email" placeholder="enter email" required><br><br>
-        </p>
-        <p>
-        <input type="password" name="password" placeholder="Enter password"><br><br>
-        </p>
-        <a href="">forget Password?</a>
-        <button type="submit">Login</button><br><br>
-        don't have an account? <a href="./index.html">register</a>
+    <form  class="parent-container">
+        <h3>LOGIN PAGE</h3>
+        <div class="form-field">
+            <input type="text" placeholder="Your Email">
+        </div>
+        <div class="form-field">
+            <input type="password" placeholder="password">
+        </div>
+        <div class="form-checkbox"> <br>
+            <input type="checkbox" id="agree">
+            <label for="agree">Remember Me<br>
+            <a href="Terms of Services"></a>
+            </label>
+        </div>
+        <div>
+            <button class="btn-grad">LOGIN</button>
+            <div class="form-field login-link">
+            Don't have an account?
+            <a href="./index.html">register here</a>
+        </div>
+        </div>
     </form>
 </body>
 </html>
